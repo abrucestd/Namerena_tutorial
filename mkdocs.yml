@@ -1,0 +1,29 @@
+site_name: Namerena-Tutorial
+nav:
+  - 首页: index.md
+  - 基础教程:
+      - 1 基础知识与玩法: basic.md
+      - 2 pbb 测号器（新版）: new_pbb.md
+      - 3 pbb 测号器（原版）: pbb.md
+      - 4 偷看器、评分与官方测试: "SP&htmltools&官评测试.md"
+      - 5 Data Structure: DataStructure.md
+      - 6 openbox: openbox.md
+  - 常用语与 bot: "常用语&bot.md"
+  - 进阶教程:
+      - 1 基础知识: ex-chp1.md
+      - 2 简易算号原理: ex-chp8.md
+      - 3 算号代码解析与优化: deep-chp1.md
+      - 4 游戏机理与机制理解: deep-chp2.md
+theme:
+  name: readthedocs
+  highlightjs: false
+  prev_next_buttons_location: none
+  locale: zh_CN
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
